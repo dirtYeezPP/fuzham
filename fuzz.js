@@ -8,7 +8,7 @@ const words = ["cat", "car", "apple", "banana",
 const MAX_RESULTS = 5;
 
 function levenshtein(a, b) {
-
+    
 }
 
 const input = document.getElementById("search");
